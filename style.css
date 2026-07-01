@@ -1,0 +1,92 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+     --White: hsl(0, 0%, 100%);
+     --Stone-100: hsl(30, 54%, 90%);
+     --Stone-150: hsl(30, 18%, 87%);
+     --Stone-600: hsl(30, 10%, 34%);
+     --Stone-900: hsl(24, 5%, 18%);
+     --Brown-800: hsl(14, 45%, 36%);
+     --Rose-800: hsl(332, 51%, 32%);
+     --Rose-50: hsl(330, 100%, 98%);
+
+}
+body{
+    background-color: var(--Stone-100);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+.main-container{
+    display: flex;
+    justify-content: center;
+}
+.card{
+    max-width: 700px;
+    width: 100%;
+    background: var(--White);
+    padding: 35px;
+    border-radius: 20px;
+}
+.card img{
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+h1{
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+.text1{
+    color: var(--Stone-900);
+    margin-bottom: 20px;
+
+}
+.prep{
+    background-color: var(--Rose-50);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.prep h3{
+    color: var(--Rose-800);
+    margin-bottom: 20px;
+}
+h2{
+    color: var(--Brown-800);
+    margin-bottom: 15px;
+}
+ul,ol{
+    padding-left: 20px;
+}
+li::marker{
+    color: var(--Brown-800);
+    margin: 20px;
+}
+hr{
+    margin: 20px 20px;
+}
+.nutrition-text{
+    margin-bottom: 20px;
+}
+.nutrition-table{
+    width: 80%;
+}
+
+.row{
+    justify-content:space-between;
+    display:flex;
+    padding: 10px 15px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+
+}
+.row strong{
+    color: var(--Brown-800);
+}
+.row:last-child{
+    border-bottom: none;
+}
